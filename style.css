@@ -80,6 +80,7 @@ h1 { font-size: 2.5rem; letter-spacing: 2px; }
     gap: 20px;
 }
 
+/* Estilo dos cards */
 .card-glass {
     background: rgba(255, 255, 255, 0.03);
     padding: 25px;
