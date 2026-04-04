@@ -1,7 +1,25 @@
 const operadores = [
-    { nome: 'Subtração', simbolo: '-', desc: 'Subtrai o segundo valor do primeiro.', exemplo: '10 - 5', res: 5 },
-    { nome: 'Multiplicação', simbolo: '*', desc: 'Multiplica dois valores.', exemplo: '7 * 6', res: 42 },
-    { nome: 'Divisão', simbolo: '/', desc: 'Divide o primeiro valor pelo segundo.', exemplo: '100 / 4', res: 25 },
+    {
+        nome: 'Subtração',
+        simbolo: '-',
+        desc: 'Subtrai o segundo valor do primeiro.',
+        exemplo: '10 - 5',
+        res: 5
+    },
+    { 
+        nome: 'Multiplicação', 
+        simbolo: '*', 
+        desc: 'Multiplica dois valores.', 
+        exemplo: '7 * 6', 
+        res: 42 
+    },
+    { 
+        nome: 'Divisão', 
+        simbolo: '/', 
+        desc: 'Divide o primeiro valor pelo segundo.', 
+        exemplo: '100 / 4', 
+        res: 25 
+    },
     { nome: 'Exponenciação', simbolo: '**', desc: 'Eleva a base ao expoente.', exemplo: '2 ** 3', res: 8 },
     { nome: 'Resto', simbolo: '%', desc: 'Retorna o resto da divisão entre dois valores.', exemplo: '10 % 3', res: 1 },
     { nome: 'Soma', simbolo: '+', desc: 'Soma dois valores.', exemplo: '5 + 5', res: 10 },
