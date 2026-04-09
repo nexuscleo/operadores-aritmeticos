@@ -54,6 +54,55 @@ const operadores = [
         desc: 'Decrementa o valor em 1.',
         exemplo: 'let x = 10; x--',
         res: 9
+    },
+    {
+        nome: 'Atribuição',
+        simbolo: '=',
+        desc: 'Atribui um valor à variável.',
+        exemplo: 'let x = 10',
+        res: 10
+    },
+    {
+        nome: 'Atribuição de Soma',
+        simbolo: '+=',
+        desc: 'Soma um valor à variável.',
+        exemplo: 'let x = 5; x += 5',
+        res: 10
+    },
+    {
+        nome: 'Atribuição de Subtração',
+        simbolo: '-=',
+        desc: 'Subtrai um valor da variável.',
+        exemplo: 'let x = 10; x -= 5',
+        res: 5
+    },
+    {
+        nome: 'Atribuição de Multiplicação',
+        simbolo: '*=',
+        desc: 'Multiplica a variável por um valor.',
+        exemplo: 'let x = 7; x *= 6',
+        res: 42
+    },
+    {
+        nome: 'Atribuição de Divisão',
+        simbolo: '/=',
+        desc: 'Divide a variável por um valor.',
+        exemplo: 'let x = 100; x /= 4',
+        res: 25
+    },
+    {
+        nome: 'Atribuição de Resto',
+        simbolo: '%=',
+        desc: 'Atribui o resto da divisão à variável.',
+        exemplo: 'let x = 10; x %= 3',
+        res: 1
+    },
+    {
+        nome: 'Atribuição de Exponenciação',
+        simbolo: '**=',
+        desc: 'Eleva a variável à potência.',
+        exemplo: 'let x = 2; x **= 3',
+        res: 8
     }
 ];
 
